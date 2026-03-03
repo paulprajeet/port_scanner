@@ -1,45 +1,35 @@
-🛡️ Python Port Scanner
-Overview
-This is a lightweight network security tool designed to scan IP addresses for open TCP ports. It is built to help developers and students understand socket programming, network connectivity, and basic cybersecurity auditing.
+# 🛡️ Python Port Scanner
 
-Features
-Single & Multi-Target Scanning: Scan one IP or a list of IPs separated by commas.
+### Overview
+A lightweight, high-performance Python-based TCP port scanner designed for security auditing and network analysis. This tool allows users to scan single or multiple IP addresses efficiently with color-coded terminal feedback.
 
-Custom Port Range: Choose the specific number of ports you want to audit.
+### Features
+* **Multi-Target Scanning:** Support for scanning multiple IP addresses separated by commas.
+* **Customizable Port Range:** Users can define the specific depth of the scan.
+* **Optimized Performance:** Built-in 0.5s timeout prevents the script from hanging on filtered ports.
+* **Terminal UI Enhancement:** Green/Yellow color coding for better readability of scan results.
+* **Clean Error Handling:** Gracefully ignores closed connections for a noise-free output.
 
-Connection Timeout: Optimized with a 0.5s timeout to ensure fast scanning without hanging.
+### Technologies Used
+* **Python 3**
+* **Socket Library** (Native)
+* **Termcolor** (Third-party UI library)
+* **Git** (Version Control)
 
-Colorized Terminal Output: Uses termcolor to highlight open ports and scan status.
+### Editing the Project Using Your Preferred IDE
+You can work on this project locally using any preferred IDE (VS Code or PyCharm recommended). By cloning the repository, you can easily customize the scanning logic, add multi-threading support, or update the UI.
 
-Error Handling: Silently skips closed or filtered ports for a clean interface.
+### Requirements
+* **Python 3.x** installed.
+* **pip** installed (to manage dependencies).
 
-Clean UI: Simple command-line prompts for ease of use.
+### How to Run
+1. **Clone this repository:** `git clone https://github.com/paulprajeet/port_scanner.git`
+2. **Install the necessary dependencies:** `pip install termcolor`
+3. **Start the scanner:** `python portscanner.py`
 
-Technologies Used
-Python 3
+### Disclaimer
+**For Educational Purposes Only.** Unauthorized scanning of networks is strictly prohibited. The author is not responsible for any misuse of this tool. Ensure you have explicit permission before scanning any target system.
 
-Socket Library (Built-in)
-
-Termcolor (For UI enhancement)
-
-
-Editing the Project Using Your Preferred IDE
-You can work on this script locally using any preferred IDE (VS Code or PyCharm recommended).
-By cloning the repository, you can customize the timeout settings, add multi-threading, or update the UI and push your changes easily.
-
-Requirements
-Python 3.x installed
-
-pip (Python package manager) installed
-
-How to Run
-Clone this repository: https://github.com/paulprajeet/port_scanner.git
-
-Navigate to the folder: cd port_scanner
-
-Install the necessary dependencies: pip install termcolor
-
-Run the script: python portscanner.py
-
-Disclaimer
-For Educational Purposes Only. Unauthorized scanning of networks is strictly prohibited. The author is not responsible for any misuse of this tool. Always ensure you have explicit permission before scanning any target.
+### License
+This project is licensed under the MIT License.
